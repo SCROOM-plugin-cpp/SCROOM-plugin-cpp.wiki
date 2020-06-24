@@ -19,8 +19,6 @@ pacman -Syu
 pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-boost mingw-w64-x86_64-gtk2 mingw-w64-x86_64-glade mingw-w64-x86_64-libglade mingw-w64-x86_64-gtest libtool pkg-config mingw-w64-x86_64-dlfcn automake autoconf doxygen make ccache git
 ```
 
-Note: Copied manually from: https://gitlab.com/sep-group-2/scroom/-/wikis/Setting-up-a-Windows-Development-Environment and https://gitlab.com/sep-group-2/scroom/-/wikis/Building-Scroom-on-Windows
-
 # Building on Windows
 1. Switch to the branch that you want to build
 2. Create a folder somewhere into which you want Scroom to be built, e.g. `C:/Users/User/Desktop/scroombuild`
@@ -31,3 +29,5 @@ Note: Copied manually from: https://gitlab.com/sep-group-2/scroom/-/wikis/Settin
 7. Invoke `make install-win-portable`
 
 The folder C:/Users/User/Desktop/scroombuild should now contain the Scroom executable and all libraries it requires. Simply run scroom.exe and everything should work. The application is fully portable so you should be able to copy the folder to any other Windows machine and run Scroom there.
+
+Note: Copied manually from: https://gitlab.com/sep-group-2/scroom/-/wikis/Setting-up-a-Windows-Development-Environment and https://gitlab.com/sep-group-2/scroom/-/wikis/Building-Scroom-on-Windows
