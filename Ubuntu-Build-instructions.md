@@ -1,4 +1,4 @@
-Building on Ubuntu 18.04 is rather straight-forward:
+Building on Ubuntu 18.04 is rather straight-forward (see also the `travis` script in the project's root:
 
 1. Make sure that you have the following packages available:
 ```
@@ -11,5 +11,4 @@ pkg-config doxygen graphviz ccache libc6-dev
   `git clone https://github.com/SCROOM-plugin-cpp/SCROOM-plugin-cpp.git`
 3. `cd` into the SCROOM-plugin-cpp folder
 4. initialize the submodule: `git submodule init && git submodule update`
-4. do `autoreconf -i` followed by `./configure`
-5. build SCROOM through `make -j4`
+5. follow the steps in the `travis` file, or do a `chmod 755 ./travis` and compile using that script: `./travis`
