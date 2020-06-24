@@ -8,7 +8,7 @@ google-mock libcairo2-dev libglade2-dev libglib2.0-dev libgtk2.0-dev libtiff5-de
 pkg-config doxygen graphviz ccache libc6-dev
 ```
 2. clone the git repository:
-  `git clone https://github.com/SCROOM-plugin-cpp/SCROOM-plugin-cpp.git`
+  `git clone https://github.com/SCROOM-plugin-cpp/SCROOM-plugin-cpp.git --recursive`
 3. `cd` into the SCROOM-plugin-cpp folder
-4. initialize the submodule: `git submodule init && git submodule update`
-5. follow the steps in the `travis` file, or do a `chmod 755 ./travis` and compile using that script: `./travis`
+4. follow the steps in the `travis` file, 
+   or do a `chmod 755 ./travis && TRAVIS_OS_NAME=linux` and compile using that script: `./travis`
