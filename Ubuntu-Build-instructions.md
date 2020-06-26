@@ -1,4 +1,5 @@
-Building on Ubuntu 18.04 is rather straight-forward (see also the `travis` script in the project's root:
+Building on Ubuntu 18.04 is rather straightforward (see also the `travis` script in the project's root).
+It requires you to first build the Scroom core app, and then build the Scroom plugins that reside in this repository.
 
 1. Make sure that you have the following packages available:
 ```
