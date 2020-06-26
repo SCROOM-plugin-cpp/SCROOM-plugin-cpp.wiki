@@ -1,3 +1,8 @@
+The intention of the Windows build is to use tools that allow native compilation similar to the build on Linux, as much as possible. 
+To that end, MSYS2 is used to emulate a Linux build environment.
+
+You first need to build the Scroom core app, and then build the Scroom plugins that reside in this repository.
+
 # Setting up a Windows VM
 Using a dedicated VM is of course not necessary but very convenient for separating everything from your native environment, reverting to snapshots etc.
 The pre-built VMs from Microsoft are quite handy for this purpose. If you have the resources, do yourself a favor and give the VM 4GB of RAM and 4 CPU cores.
